@@ -27,9 +27,7 @@ USER_POOL = [
 ]
 
 discount_counter = 0
-FLASH_SALE_TRIGGER_PRODUCT = 'p_03'
 discount_view_burst = 0
-
 
 # Initialize Kafka producer
 def create_producer():
@@ -77,9 +75,9 @@ def generate_normal_event():
         'event_source': 'normal'
     }
 
-def generate_discount_event():
+def generate_discount_event(burst_product_id):
     user_id = random.choice(USER_POOL)
-    product = PRODUCTS[FLASH_SALE_TRIGGER_PRODUCT]
+    product = PRODUCTS[burst_product_id]
 
     # 95% views, only 5% purchases to simulate high interest low conversion
     event_type = random.choices(
@@ -91,7 +89,7 @@ def generate_discount_event():
 
     return {
         'user_id': user_id,
-        'product_id': FLASH_SALE_TRIGGER_PRODUCT,
+        'product_id': burst_product_id,
         'product_name': product['name'],
         'product_category': product['category'],
         'event_type': event_type,
@@ -130,16 +128,17 @@ def run_producer():
                 discount_counter = 0 
                 discount_sessions += 1
                 burst_size = random.randint(110, 130)
+                burst_product_id = random.choice(PRODUCT_IDS)
 
                 print()
                 print(f"  {'─'*51}")
                 print(f"  [DISCOUNT BURST #{discount_sessions}] "
                       f"Sending {burst_size} events for "
-                      f"{PRODUCTS[FLASH_SALE_TRIGGER_PRODUCT]['name']}")
+                      f"{PRODUCTS[burst_product_id]['name']} ({burst_product_id})")
                 print(f"  {'─'*51}")
 
                 for _ in range(burst_size):
-                    event = generate_discount_event()
+                    event = generate_discount_event(burst_product_id)
                     future = producer.send(
                         TOPIC_NAME,
                         key=event['product_id'],
