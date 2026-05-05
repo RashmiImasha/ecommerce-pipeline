@@ -46,9 +46,6 @@ def main():
     print("=" * 55)
     print("  E-Commerce Pipeline Launcher")
     print("=" * 55)
-    print()
-    print("  Make sure Docker is running first!")
-    print()
     
     # Register shutdown handler
     signal.signal(signal.SIGINT, shutdown)
@@ -70,12 +67,9 @@ def main():
     processes.append(("FastAPI Backend", backend_process))
     print(f"  [RUNNING]  FastAPI Backend — PID {backend_process.pid}")
 
-    print()
     print("=" * 55)
     print("  All services running!")
-    print("  Press Ctrl+C to stop everything")
     print("=" * 55)
-    print()
 
     # ── Monitor processes ──
     while True:

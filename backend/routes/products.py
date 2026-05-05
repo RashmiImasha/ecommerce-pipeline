@@ -18,7 +18,7 @@ PRODUCTS = {
 
 # get top products by views
 @router.get("/top")
-def get_top_products(limit: int = 10):
+def get_top_products(limit: int = 5):
     rows = fetch_all("""
         SELECT 
             product_id,

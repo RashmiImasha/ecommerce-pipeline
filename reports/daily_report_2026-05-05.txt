@@ -1,0 +1,34 @@
+============================================================
+   E-COMMERCE DAILY ANALYTICS REPORT
+   Date: 2026-05-05
+   Generated at: 2026-05-05 14:01:13 UTC
+============================================================
+
+[ USER SEGMENTATION SUMMARY ]
+----------------------------------------
+  Total Unique Users : 100
+  Buyers             : 42
+  Window Shoppers    : 58
+  Buyer Rate         : 42.0%
+
+[ TOP 5 MOST VIEWED PRODUCTS ]
+----------------------------------------
+  Rank  Product                   Category        Views    Purchases  Conversion
+  ---------------------------------------------------------------------------
+  1     Xbox Series X             Gaming          359      15         4.18%
+  2     iPad Air                  Tablets         339      10         2.95%
+  3     Samsung Galaxy S24        Smartphones     266      10         3.76%
+  4     iPhone 15 Pro             Smartphones     136      3          2.21%
+  5     Dell XPS 15 Laptop        Laptops         33       5          15.15%
+
+[ CONVERSION RATE ANALYSIS ]
+----------------------------------------
+  Xbox Series X               4.18%  ██
+  iPad Air                    2.95%  █
+  Samsung Galaxy S24          3.76%  █
+  iPhone 15 Pro               2.21%  █
+  Dell XPS 15 Laptop         15.15%  ███████
+
+============================================================
+  END OF REPORT
+============================================================
