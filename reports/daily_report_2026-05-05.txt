@@ -1,33 +1,33 @@
 ============================================================
    E-COMMERCE DAILY ANALYTICS REPORT
    Date: 2026-05-05
-   Generated at: 2026-05-05 14:01:13 UTC
+   Generated at: 2026-05-06 04:47:49 UTC
 ============================================================
 
 [ USER SEGMENTATION SUMMARY ]
 ----------------------------------------
   Total Unique Users : 100
-  Buyers             : 42
-  Window Shoppers    : 58
-  Buyer Rate         : 42.0%
+  Buyers             : 47
+  Window Shoppers    : 53
+  Buyer Rate         : 47.0%
 
 [ TOP 5 MOST VIEWED PRODUCTS ]
 ----------------------------------------
   Rank  Product                   Category        Views    Purchases  Conversion
   ---------------------------------------------------------------------------
-  1     Xbox Series X             Gaming          359      15         4.18%
-  2     iPad Air                  Tablets         339      10         2.95%
-  3     Samsung Galaxy S24        Smartphones     266      10         3.76%
-  4     iPhone 15 Pro             Smartphones     136      3          2.21%
-  5     Dell XPS 15 Laptop        Laptops         33       5          15.15%
+  1     Xbox Series X             Gaming          366      16         4.37%
+  2     iPad Air                  Tablets         343      12         3.5%
+  3     Samsung Galaxy S24        Smartphones     270      10         3.7%
+  4     iPhone 15 Pro             Smartphones     142      4          2.82%
+  5     PlayStation 5             Gaming          132      11         8.33%
 
 [ CONVERSION RATE ANALYSIS ]
 ----------------------------------------
-  Xbox Series X               4.18%  ██
-  iPad Air                    2.95%  █
-  Samsung Galaxy S24          3.76%  █
-  iPhone 15 Pro               2.21%  █
-  Dell XPS 15 Laptop         15.15%  ███████
+  Xbox Series X               4.37%  ██
+  iPad Air                     3.5%  █
+  Samsung Galaxy S24           3.7%  █
+  iPhone 15 Pro               2.82%  █
+  PlayStation 5               8.33%  ████
 
 ============================================================
   END OF REPORT
